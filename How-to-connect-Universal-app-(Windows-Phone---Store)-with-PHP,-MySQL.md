@@ -1,4 +1,4 @@
-# Applies to: Windows Phone 8.1 – Windows 8.1 (WinRT)
+### # Applies to: Windows Phone 8.1 – Windows 8.1 (WinRT)
 Windows Phone 8.1 brings new codes and methods to serve as the basic utilities of the developers.
 
 One of the basic codes for every developer is connect to a distant or local server. PHP & MySQL is one of the most common combinations to build the the server-side. phpmyadmin is the solution given to interact easily with the data in a way to visualize, edit, remove or store data in the MySQL database. 
